@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Ayush Rajput's portfolio shapes: a green arrow house, a blue figure on a brown arch, a lilac house and a black sparkle" width="100%">
+<img src="banner.svg?v=2" alt="Ayush Rajput's portfolio shapes: a green arrow house, a blue figure on a brown arch, a lilac house and a black sparkle" width="100%">
 
 # Ayush Rajput
 
