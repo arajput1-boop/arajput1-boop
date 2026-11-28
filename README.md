@@ -14,14 +14,17 @@ Product designer, UX researcher and AI design engineer. I was a visual designer 
 
 ### LANDING (fintech)
 A guide for international students and newcomers learning the US financial system.
+
 **What happened:** six newcomers could follow it as a map. What they missed drove two rebuilds.
 
 ### Civic Signal (civic tech)
 A tool for Prince George's County analysts that reads 311 requests next to road-condition data.
+
 **What happened:** it narrows 69,461 complaints to checkable leads, each ending in questions for the county. Not yet tested with council staff.
 
 ### Relay (B2B SaaS)
 A way to keep decisions and open questions from getting lost when work changes hands.
+
 **What happened:** expert review found seven issues, all fixed. The prototype is live.
 
 Full case studies and live prototypes: [ayushrajputdesign.me](https://ayushrajputdesign.me)
